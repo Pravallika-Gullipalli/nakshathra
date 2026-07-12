@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Sparkles, Star, Eye } from 'lucide-react';
+import { Sparkles, Star } from 'lucide-react';
 
 interface ProductItem {
   id: number;
@@ -140,18 +140,12 @@ export const Products: React.FC = () => {
                   {product.description}
                 </p>
 
-                {/* Pricing & CTA */}
+                {/* Pricing */}
                 <div className="flex items-center justify-between pt-4 border-t border-primary/5 mt-auto">
                   <div className="flex flex-col">
                     <span className="text-[10px] text-dark/40 font-display font-semibold uppercase tracking-wider">Price</span>
                     <span className="text-xl font-display font-extrabold text-primary">{product.price}</span>
                   </div>
-                  
-                  {/* View Details CTA */}
-                  <button className="flex items-center space-x-2 bg-primary/10 group-hover:bg-primary text-primary group-hover:text-white px-4 py-2.5 rounded-full font-display text-xs font-bold transition-all duration-350">
-                    <Eye size={14} />
-                    <span>View Details</span>
-                  </button>
                 </div>
               </div>
             </motion.div>
