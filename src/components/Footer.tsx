@@ -76,7 +76,7 @@ export const Footer: React.FC = () => {
           <div className="lg:col-span-2 space-y-4">
             <h3 className="font-display font-bold text-sm uppercase tracking-wider text-secondary">Quick Links</h3>
             <ul className="space-y-2.5 text-sm font-body text-white/80">
-              {['home', 'about', 'ingredients', 'process', 'testimonials', 'faq', 'contact'].map((item) => (
+              {['home', 'about', 'ingredients', 'process', 'faq', 'contact'].map((item) => (
                 <li key={item}>
                   <button
                     onClick={() => handleScrollTo(item)}

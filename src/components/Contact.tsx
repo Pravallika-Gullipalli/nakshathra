@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Mail, Phone, MapPin, Clock, Send, Sparkles, Map } from 'lucide-react';
+import { Phone, Send, Sparkles, Leaf } from 'lucide-react';
 
 export const Contact: React.FC = () => {
   const [formData, setFormData] = useState({
@@ -68,30 +68,6 @@ export const Contact: React.FC = () => {
               <div className="space-y-4">
                 <div className="flex items-start space-x-4">
                   <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center text-primary flex-shrink-0 mt-0.5">
-                    <MapPin size={18} />
-                  </div>
-                  <div>
-                    <h4 className="font-display font-semibold text-sm text-dark">Our Address</h4>
-                    <p className="text-xs sm:text-sm text-dark/60 mt-0.5 leading-relaxed">
-                      Star Villa, 4th Cross Road, Gandhi Nagar, Adyar,<br />Chennai - 600020, Tamil Nadu, India
-                    </p>
-                  </div>
-                </div>
-
-                <div className="flex items-start space-x-4">
-                  <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center text-primary flex-shrink-0 mt-0.5">
-                    <Mail size={18} />
-                  </div>
-                  <div>
-                    <h4 className="font-display font-semibold text-sm text-dark">Email Inquiries</h4>
-                    <a href="mailto:hello@nakshathraorganic.com" className="text-xs sm:text-sm text-primary hover:underline mt-0.5 block">
-                      hello@nakshathraorganic.com
-                    </a>
-                  </div>
-                </div>
-
-                <div className="flex items-start space-x-4">
-                  <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center text-primary flex-shrink-0 mt-0.5">
                     <Phone size={18} />
                   </div>
                   <div>
@@ -106,42 +82,19 @@ export const Contact: React.FC = () => {
                     </div>
                   </div>
                 </div>
-
-                <div className="flex items-start space-x-4">
-                  <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center text-primary flex-shrink-0 mt-0.5">
-                    <Clock size={18} />
-                  </div>
-                  <div>
-                    <h4 className="font-display font-semibold text-sm text-dark">Operating Hours</h4>
-                    <p className="text-xs sm:text-sm text-dark/60 mt-0.5 block">
-                      Mon - Sat: 9:00 AM - 6:00 PM (IST)
-                    </p>
-                  </div>
-                </div>
               </div>
             </div>
 
-            {/* Premium map placeholder */}
-            <div className="relative rounded-[32px] overflow-hidden shadow-md border-2 border-white aspect-[16/9] w-full bg-softgreen/40 flex items-center justify-center group cursor-pointer">
-              {/* Map grid background pattern */}
-              <div 
-                className="absolute inset-0 bg-cover bg-center opacity-30 mix-blend-multiply transition-transform duration-700 group-hover:scale-105" 
-                style={{ backgroundImage: `url('https://images.unsplash.com/photo-1524661135-423995f22d0b?q=80&w=600&auto=format&fit=crop')` }}
-              />
-              <div className="absolute inset-0 bg-gradient-to-tr from-primary/10 via-transparent to-primary/5 z-0" />
-              
-              <div className="relative z-10 flex flex-col items-center space-y-2.5 text-center px-4">
-                <div className="w-11 h-11 rounded-full bg-primary text-white flex items-center justify-center shadow-lg animate-bounce">
-                  <MapPin size={20} className="fill-white/20" />
-                </div>
-                <div>
-                  <h5 className="font-display font-bold text-sm text-dark">Adyar Homestead, Chennai</h5>
-                  <p className="text-[10px] text-dark/60 mt-0.5">Click to view on Google Maps</p>
-                </div>
-                <div className="inline-flex items-center space-x-1 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-primary border border-primary/10 text-[10px] font-display font-semibold shadow-sm">
-                  <Map size={10} />
-                  <span>Interactive Map Placeholder</span>
-                </div>
+            {/* Custom info card to balance height and provide value */}
+            <div className="relative rounded-[32px] overflow-hidden p-8 bg-gradient-to-br from-primary/5 to-secondary/15 border border-primary/10 shadow-sm flex flex-col justify-center space-y-4">
+              <div className="w-12 h-12 rounded-2xl bg-primary/10 flex items-center justify-center text-primary">
+                <Leaf size={24} />
+              </div>
+              <div>
+                <h4 className="font-display font-bold text-lg text-dark">Custom & Fresh Batches</h4>
+                <p className="text-xs sm:text-sm text-dark/70 mt-2 leading-relaxed font-body">
+                  Since all our organic wellness essentials are handmade in small quantities to maintain purity and freshness, you can also request customized packaging or custom ingredient combinations for special occasions. Get in touch with us to discuss your requirements!
+                </p>
               </div>
             </div>
           </motion.div>

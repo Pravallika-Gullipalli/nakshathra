@@ -19,7 +19,6 @@ export const Navbar: React.FC = () => {
     { label: 'Categories', href: '#categories', id: 'categories' },
     { label: 'Products', href: '#products', id: 'products' },
     { label: 'Process', href: '#process', id: 'process' },
-    { label: 'Testimonials', href: '#testimonials', id: 'testimonials' },
     { label: 'FAQ', href: '#faq', id: 'faq' },
     { label: 'Contact', href: '#contact', id: 'contact' },
   ];
